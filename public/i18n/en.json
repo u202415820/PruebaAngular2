@@ -1,0 +1,21 @@
+{
+  "app": {
+    "title": "DiseaseFYI"
+  },
+  "diseases": {
+    "title": "Global Disease Data"
+  },
+  "card": {
+    "deaths": "Deaths",
+    "recovered": "Recovered",
+    "population": "Population",
+    "continent": "Continent",
+    "cases": "Confirmed Cases",
+    "viewDetails": "View Details",
+    "share": "Share Disease Data"
+  },
+  "footer": {
+    "copyright": "Copyright © 2026 DiseaseFYI. All rights reserved.",
+    "developed": "Developed by"
+  }
+}

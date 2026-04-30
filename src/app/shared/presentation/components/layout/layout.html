@@ -1,0 +1,16 @@
+<mat-toolbar color="primary" aria-label="Main toolbar">
+  <img [src]="logoUrl"
+       alt="DiseaseFYI logo"
+       height="40"
+       class="mr-2"/>
+  <span>{{ 'app.title' | translate }}</span>
+  <span class="spacer"></span>
+  <app-language-switcher/>
+</mat-toolbar>
+
+<div class="content" aria-label="Disease data section">
+  <h2>{{ 'diseases.title' | translate }}</h2>
+  <app-disease-list [diseases]="diseases()"/>
+</div>
+
+<app-footer/>

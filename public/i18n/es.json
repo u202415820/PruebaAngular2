@@ -1,0 +1,21 @@
+{
+  "app": {
+    "title": "DiseaseFYI"
+  },
+  "diseases": {
+    "title": "Datos Globales de Enfermedades"
+  },
+  "card": {
+    "deaths": "Muertes",
+    "recovered": "Recuperados",
+    "population": "Población",
+    "continent": "Continente",
+    "cases": "Casos Confirmados",
+    "viewDetails": "Ver Detalles",
+    "share": "Compartir Datos"
+  },
+  "footer": {
+    "copyright": "Copyright © 2026 DiseaseFYI. Todos los derechos reservados.",
+    "developed": "Desarrollado por"
+  }
+}

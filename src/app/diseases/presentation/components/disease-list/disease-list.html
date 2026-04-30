@@ -1,0 +1,7 @@
+<mat-grid-list cols="3" rowHeight="600px" aria-label="Disease data list">
+  @for (disease of diseases(); track disease.country) {
+    <mat-grid-tile>
+      <app-disease-item [disease]="disease"/>
+    </mat-grid-tile>
+  }
+</mat-grid-list>
